@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Ray Called a Second Guard for a Vote — one-line late excuse (<=160 chars)."""
+"""I Grabbed Brian's Latte — one-line late excuse (<=160 chars)."""
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Sorry I'm late — Ray at security has compared my badge photo to my new "
-    "haircut since 8:52, and he's called a second guard over for a vote."
+    "Sorry I'm late — I grabbed Brian's latte at 8:40, and his wife has "
+    "been explaining their divorce to me ever since."
 )
 
 
-# One small honest office specific: badge photo vs new haircut, vote pending.
+# One mistaken latte, one wife still explaining the divorce: scene ongoing.
 def candidate_paths():
     paths = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
